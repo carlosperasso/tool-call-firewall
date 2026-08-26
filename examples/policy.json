@@ -1,0 +1,24 @@
+{
+  "tools": {
+    "send_email": {
+      "required": [
+        "recipient",
+        "subject"
+      ],
+      "allowed_arguments": [
+        "recipient",
+        "subject",
+        "body",
+        "amount"
+      ],
+      "approval_over": {
+        "amount": 1000
+      },
+      "deny_patterns": {
+        "recipient": [
+          "*@blocked.example"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-call-firewall"
+version = "1.0.0"
+description = "A policy firewall for tool calls proposed by AI agents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Carlos Perasso" }]
+keywords = ["llm", "ai", "audit", "reliability", "local"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+tool-call-firewall = "tool_call_firewall.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

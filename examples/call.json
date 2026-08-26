@@ -1,0 +1,9 @@
+{
+  "tool": "send_email",
+  "arguments": {
+    "recipient": "client@example.com",
+    "subject": "Invoice",
+    "body": "Attached.",
+    "amount": 1500
+  }
+}
